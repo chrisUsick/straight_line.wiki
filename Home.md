@@ -6,7 +6,8 @@ Here is a list of getting started guides:
 
 ## Next steps
 
-If you want to jump into the documentation of Straightline itself [here](https://github.com/chrisUsick/straight_line).
+If you want to jump into the documentation of Straightline itself [here](https://github.com/chrisUsick/straight_line).  
+
 Check out the recipes to get an idea of how to extend Straightline for your own needs.
 
 ## Recipes
