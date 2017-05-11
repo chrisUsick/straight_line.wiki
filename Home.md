@@ -12,3 +12,5 @@ If you want to jump into the documentation of Straightline itself [here](https:/
 Check out the recipes to get an idea of how to extend Straightline for your own needs.
 
 ## Recipes
+
+ - [Creating a build task with straightline](https://github.com/chrisUsick/straight_line/wiki/Add-a-build-task)
