@@ -24,7 +24,8 @@ Next, add a `composer.json` file:
     "require": {
         "twbs/bootstrap":"4.0.0-alpha-6"
     }
-}```
+}
+```
 
 Now modify your `StraightLine.configure` block found in your `Rakefile` to look like the one above.
 
