@@ -3,6 +3,7 @@
 Here is a list of getting started guides:
 
  - PHP: [PHP Getting Started Guide](https://github.com/chrisUsick/straight_line/wiki/PHP-Getting-Started)
+   - This getting started guide will also demonstrate using the revision control features of Straightline
 
 ## Next steps
 
