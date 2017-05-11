@@ -53,7 +53,7 @@ Lastly modify `web/index.php` to use the bootstrap starter template:
   </head>
   <body>
     <h1>Hello, world!</h1>
-
+    <button type="button" class="btn btn-lg btn-primary">Press me!</button>
     <!-- jQuery (necessary for Bootstrap's JavaScript plugins) -->
     <script src="https://ajax.googleapis.com/ajax/libs/jquery/1.12.4/jquery.min.js"></script>
     <!-- Include all compiled plugins (below), or include individual files as needed -->
@@ -61,3 +61,5 @@ Lastly modify `web/index.php` to use the bootstrap starter template:
   </body>
 </html>
 ```
+
+Now run `rake sl:deploy IP=<ip of your vagrant box>` and navigate to `http://<ip of your vagrant box>/index.php` and you should see a bootstrap styled button.
