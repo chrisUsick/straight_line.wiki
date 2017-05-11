@@ -1,4 +1,4 @@
-# Adding a build tasks
+# Adding a build task
 
 This is a simple recipe that explains how to add a build task and make it execute before you deploy task.
 
