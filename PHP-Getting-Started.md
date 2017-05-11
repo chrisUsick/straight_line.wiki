@@ -17,7 +17,7 @@ The vagrant box you deployed in the last step is set up like an actual server, n
 
  - Get the IP of the VM: `vagrant ssh -c "ifconfig"`
    - There may be more than 1 network interface listed
-   - To determine the right interface use the interface that you can ping: `ping <ip address>`
+   - To determine the right IP address use the IP address that you can ping: `ping <ip address>`
    - Note: Don't try `ping 127.0.0.1` That will ping your own computer!
  - Deploy Your code: `rake sl:deploy IP=172.28.128.3` (remember to replace the IP address with the one you found)
  - test your code: `curl 172.28.128.3/index.php` or visit the page in your browser (Replace IP address with yours)
