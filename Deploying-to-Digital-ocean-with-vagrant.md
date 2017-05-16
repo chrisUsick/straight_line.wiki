@@ -33,4 +33,8 @@ vagrant plugin install vagrant-digitalocean
 
 ## 3. Provision Droplet
 
-The `provision.sh` script is already set up to deploy to digital ocean or locally.
+The `provision.sh` script is already set up to deploy to digital ocean or locally. Use the following command:  
+
+```bash
+rake sl:provision PROVIDER=digital_ocean
+```
