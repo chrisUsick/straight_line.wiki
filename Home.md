@@ -14,3 +14,4 @@ Check out the recipes to get an idea of how to extend Straightline for your own 
 ## Recipes
 
  - [Creating a build task with straightline](https://github.com/chrisUsick/straight_line/wiki/Add-a-build-task)
+ - [Deploy to Digital Ocean](https://github.com/chrisUsick/straight_line/wiki/Deploying-to-Digital-ocean-with-vagrant)
